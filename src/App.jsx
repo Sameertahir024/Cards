@@ -2,7 +2,6 @@ import { useState } from "react";
 import Card from "./Conponents/Card";
 
 const App = () => {
-  // const [Cards, setCards] = useState([]);
   const Value = [
     "A",
     "2",
